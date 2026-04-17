@@ -1,105 +1,105 @@
-# Procent składany: czas, dopłaty i obligacje IKE
+# Compound Interest: Time, Contributions, and IKE Bonds
 
-*Najważniejsza zasada finansów osobistych nie wymaga żadnych skomplikowanych strategii.*
-
----
-
-## Trzy zmienne, jeden wynik
-
-Procent składany zależy od trzech rzeczy: **czasu, kwoty startowej i miesięcznych dopłat**. Większość ludzi przecenia dwie pierwsze i niedocenia trzeciej.
-
-Założenia: stopa zwrotu 7%/rok (typowe dla zdywersyfikowanego portfela globalnego), kapitał startowy 10 000 PLN, dopłaty 500 PLN/miesiąc.
+*The most important rule of personal finance requires no complex strategies.*
 
 ---
 
-## 1. Czas — najważniejsza zmienna
+## Three Variables, One Outcome
 
-[WYKRES: ps_plot1_time_dependency.png]
+Compound interest depends on three things: **time, starting capital, and monthly contributions**. Most people overestimate the first two and underestimate the third.
 
-| Horyzont | Wpłacono łącznie | Wartość końcowa | Udział zysku |
+Assumptions: 7% annual return (typical for a diversified global portfolio), starting capital 10,000 PLN, monthly contributions of 500 PLN.
+
+---
+
+## 1. Time — The Most Important Variable
+
+[CHART: ps_plot1_time_dependency.png]
+
+| Horizon | Total deposited | Terminal value | Profit share |
 |---|---|---|---|
-| 10 lat | 70 000 PLN | 107 000 PLN | 35% |
-| 20 lat | 130 000 PLN | 273 000 PLN | 52% |
-| 30 lat | 190 000 PLN | 567 000 PLN | **67%** |
-| 40 lat | 250 000 PLN | 1 243 000 PLN | **80%** |
+| 10 years | 70,000 PLN | 107,000 PLN | 35% |
+| 20 years | 130,000 PLN | 273,000 PLN | 52% |
+| 30 years | 190,000 PLN | 567,000 PLN | **67%** |
+| 40 years | 250,000 PLN | 1,243,000 PLN | **80%** |
 
-Po 30 latach 67% końcowej wartości to zysk z odsetek — nie wpłacony kapitał. Po 40 latach: 80%. Właśnie tu "eksploduje" procent składany — w ostatniej dekadzie.
+After 30 years, 67% of the terminal value is investment gain — not deposited capital. After 40 years: 80%. This is precisely where compound interest "explodes" — in the final decade.
 
-Portfel po 30 latach jest **5.3× większy** niż po 10 latach, mimo że wpłacono tylko 2.7× więcej. Różnicę robi czas, nie dodatkowy kapitał.
+The portfolio after 30 years is **5.3× larger** than after 10 years, even though only 2.7× more capital was deposited. The difference is made by time, not by additional deposits.
 
 ---
 
-## 2. Kwota startowa — ważna, ale mniej niż myślisz
+## 2. Starting Capital — Important, But Less Than You Think
 
-[WYKRES: ps_plot2_initial_capital.png]
+[CHART: ps_plot2_initial_capital.png]
 
-| Kwota startowa | Wartość po 30 latach |
+| Starting capital | Value after 30 years |
 |---|---|
-| 0 PLN | 534 000 PLN |
-| 10 000 PLN | 567 000 PLN |
-| 25 000 PLN | 617 000 PLN |
-| 50 000 PLN | 693 000 PLN |
-| 100 000 PLN | 846 000 PLN |
+| 0 PLN | 534,000 PLN |
+| 10,000 PLN | 567,000 PLN |
+| 25,000 PLN | 617,000 PLN |
+| 50,000 PLN | 693,000 PLN |
+| 100,000 PLN | 846,000 PLN |
 
-Różnica między startem z 0 PLN a startem z 50 000 PLN po 30 latach: 159 000 PLN. Brzmi dużo. Ale 500 PLN/miesiąc przez 30 lat to 180 000 PLN wpłaconego kapitału — i daje łącznie ponad 534 000 PLN nawet bez grosza startowego.
+The difference between starting with 0 PLN and starting with 50,000 PLN after 30 years is 159,000 PLN. That sounds like a lot. But 500 PLN/month over 30 years is 180,000 PLN of deposited capital — and yields over 534,000 PLN in total value even with zero starting capital.
 
-**Wniosek:** jeśli nie masz dużego kapitału startowego — to nie jest powód żeby nie zaczynać. Regularne dopłaty robią większą robotę.
+**Conclusion:** if you don't have a large starting capital — that is not a reason to wait. Regular contributions do more of the work.
 
 ---
 
-## 3. Miesięczne dopłaty — największa dźwignia
+## 3. Monthly Contributions — The Greatest Lever
 
-[WYKRES: ps_plot3_monthly_heatmap.png]
+[CHART: ps_plot3_monthly_heatmap.png]
 
-| Dopłata/mies. | Wartość po 30 latach |
+| Monthly contribution | Value after 30 years |
 |---|---|
-| 0 PLN | 76 000 PLN |
-| 200 PLN | 303 000 PLN |
-| 500 PLN | 567 000 PLN |
-| 1 000 PLN | 1 057 000 PLN |
-| 2 000 PLN | 2 038 000 PLN |
+| 0 PLN | 76,000 PLN |
+| 200 PLN | 303,000 PLN |
+| 500 PLN | 567,000 PLN |
+| 1,000 PLN | 1,057,000 PLN |
+| 2,000 PLN | 2,038,000 PLN |
 
-Zwiększenie dopłaty z 0 do 500 PLN/miesiąc dodaje **491 000 PLN** do końcowego wyniku. Zwiększenie kapitału startowego z 0 do 50 000 PLN — 159 000 PLN.
+Increasing contributions from 0 to 500 PLN/month adds **491,000 PLN** to the final result. Increasing starting capital from 0 to 50,000 PLN adds 159,000 PLN.
 
-Heatmapa pokazuje to jeszcze wyraźniej: przy krótkim horyzoncie (5–10 lat) kwota startowa ma duże znaczenie. Przy długim (25–40 lat) miesięczna dopłata dominuje.
-
----
-
-## 4. IKE i podatek Belka
-
-[WYKRES: ps_plot4_rate_and_tax.png]
-
-Belka (19% od zysku) obniża efektywny zwrot. Dla portfela z 7% brutto po 30 latach:
-
-- **IKE (bez Belki):** 567 000 PLN
-- **Zwykłe konto + Belka na końcu:** ok. 500 000 PLN
-- **Różnica: ~67 000 PLN** — samo zwolnienie podatkowe
-
-IKE to nie tylko obligacje — możesz na nim trzymać ETF-y. Limit roczny 2025: ok. 24 000 PLN.
+The heatmap makes this even clearer: at a short horizon (5–10 years), starting capital matters more. At a long horizon (25–40 years), monthly contributions dominate.
 
 ---
 
-## 5. IKE Obligacje Skarbowe
+## 4. IKE Account and Belka Tax
 
-[WYKRES: ps_plot5_ike_bonds.png]
+[CHART: ps_plot4_rate_and_tax.png]
 
-Na IKE możesz kupować obligacje detaliczne Skarbu Państwa — i nie płacić Belki przy wykupie.
+Belka (19% tax on investment gains) reduces the effective return. For a portfolio with 7% gross return after 30 years:
 
-| Obligacja | Po 30 latach (start 10k + 500/mies.) |
+- **IKE (no Belka):** 567,000 PLN
+- **Regular account + Belka at end:** ~500,000 PLN
+- **Difference: ~67,000 PLN** — just from the tax exemption
+
+An IKE (Individual Retirement Account in Poland) is not limited to bonds — you can hold ETFs in it. 2025 annual contribution limit: approximately 24,000 PLN.
+
+---
+
+## 5. IKE Treasury Bonds
+
+[CHART: ps_plot5_ike_bonds.png]
+
+Through an IKE account you can buy Polish retail Treasury bonds — and pay no Belka tax at redemption.
+
+| Bond | After 30 years (start 10k + 500/month) |
 |---|---|
-| 1Y ROR 5.00% | ~350 000 PLN |
-| 10Y EDO 6.00%+inf | ~430 000 PLN |
+| 1Y ROR 5.00% | ~350,000 PLN |
+| 10Y EDO 6.00%+inflation | ~430,000 PLN |
 
-Obligacje nie biją ETF przy wysokich zwrotach brutto — ale są **wolne od ryzyka rynkowego**. Jako bezpieczna część portfela, szczególnie EDO w środowisku inflacyjnym, mają sens.
-
----
-
-## Trzy wnioski
-
-1. **Zacznij wcześnie** — portfel po 40 latach jest 11× większy niż po 20, mimo że wpłacono tylko 2× więcej
-2. **Dopłacaj regularnie** — 200 PLN/miesiąc po 30 latach robi więcej niż 10 000 PLN wpłacone jednorazowo
-3. **Użyj IKE** — 67 000 PLN zysku tylko z tytułu zwolnienia z Belki, bez żadnej zmiany strategii
+Bonds do not beat ETFs at high gross returns — but they carry **no market risk**. As the safe component of a portfolio, especially EDO in an inflationary environment, they make sense.
 
 ---
 
-*Kod: `procent_skladany_obligacje.ipynb` | Symulacja parametryczna | Nie jest to porada inwestycyjna.*
+## Three Conclusions
+
+1. **Start early** — a portfolio after 40 years is 11× larger than after 20, even though only 2× more was deposited
+2. **Contribute regularly** — 200 PLN/month over 30 years adds more than a one-time 10,000 PLN deposit
+3. **Use an IKE** — 67,000 PLN of extra gain purely from Belka tax exemption, with no change in strategy
+
+---
+
+*Code: `procent_skladany_obligacje.ipynb` | Parametric simulation | Not investment advice.*
